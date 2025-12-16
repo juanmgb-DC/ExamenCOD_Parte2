@@ -34,6 +34,8 @@ El paso fundamental es clonar el repositorio original y cambiar el remote para q
 - Realiza una modificación en el código en la web de tu repositorio en GitHub
 - Utiliza fetch para descargar los cambios realizados en tu repositorio.
 
+Cambio de prueba para Apartado 2
+
 Pregunta
 - Explica los pasos para que el código modificado en GitHub, llegue a tu rama principal local. Explícalo con capturas de pantalla.
 
