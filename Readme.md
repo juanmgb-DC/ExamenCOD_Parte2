@@ -39,6 +39,10 @@ Cambio de prueba para Apartado 2
 Pregunta
 - Explica los pasos para que el código modificado en GitHub, llegue a tu rama principal local. Explícalo con capturas de pantalla.
 
+![img_2.png](img_2.png)
+![img_3.png](img_3.png)
+![img_4.png](img_4.png)
+
 ### Apartado 3
 
 - Realiza otro cambio desde la web de tu repositorio en GitHub.
