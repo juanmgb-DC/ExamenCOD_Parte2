@@ -11,9 +11,23 @@
 
 - Clona este repositorio.
 - Modifica este Readme, poniendo tu nombre completo, realiza un `commit` con el mensaje *"Apartado 1"* y un `push`.
+ 
+ Juan Martínez González-Besada
 
 Pregunta 
 - ¿Qué paso es fundamental cuando clonamos un repositorio ajeno para que podamos subir nuestros propios commits? Explícalo y utiliza capturas de pantalla.
+
+Cuando clonamos un repositorio que no es nuestro, Git nos permite hacer commits en local, pero no podemos subirlos al repositorio original si no tenemos permisos de escritura.
+El paso fundamental es clonar el repositorio original y cambiar el remote para que apunte a nuestro propio repositorio
+
+![img.png](img.png)
+
+
+![img_1.png](img_1.png)
+
+
+
+
 
 ### Apartado 2
 
