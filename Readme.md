@@ -53,3 +53,5 @@ Cambio de prueba para Apartado 3
 Pregunta
 - Explica los pasos dados para que el cambio realizado en GitHub, llegue a tu rama principal local. Explícalo con capturas de pantalla.
 
+![img_5.png](img_5.png) MODIFICAMOS EL REPOSITORIO MEDIANTE LA WEB Y HACEMOS COMMIT CHANGES
+![img_6.png](img_6.png) HACEMOS EL PULL PARA DESCARGAR LOS CAMBIOS DESDE MI REPOSITORIO REMOTO Y LOS APLICARÁ EN MI RAMA LOCAL
